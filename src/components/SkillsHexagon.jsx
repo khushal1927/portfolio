@@ -12,6 +12,8 @@ const SKILLS = [
     tagline: 'Trees, graphs, dynamic programming & problem solving',
     chip: 'O(log n)',
     tone: 'light',
+    href: 'https://leetcode.com/u/Khushal1927/',
+    linkLabel: 'LeetCode',
   },
   {
     id: 'java',
@@ -403,6 +405,17 @@ export default function SkillsHexagon() {
                   </div>
                   <div className="sk-card-foot">
                     <span className="sk-card-name">{skill.name}</span>
+                    {skill.href && (
+                      <a
+                        href={skill.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="sk-card-link"
+                        onClick={(e) => e.stopPropagation()}
+                      >
+                        {skill.linkLabel} <span aria-hidden="true">↗</span>
+                      </a>
+                    )}
                   </div>
                 </div>
               </article>

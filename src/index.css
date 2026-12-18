@@ -1978,6 +1978,28 @@ a {
   line-height: 1;
 }
 
+.sk-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.24rem 0.56rem;
+  border-radius: 999px;
+  background-color: #1d1d1c;
+  color: #f4f4f0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: clamp(0.46rem, 0.54vw, 0.52rem);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.sk-card-link:hover {
+  transform: translateY(-1px);
+  background-color: #000000;
+}
+
 /* Right-side monospace skills index */
 .sk-list {
   position: absolute;
@@ -2093,6 +2115,11 @@ a {
 
   .sk-card-name {
     font-size: 0.82rem;
+  }
+
+  .sk-card-link {
+    padding: 0.16rem 0.42rem;
+    font-size: 0.42rem;
   }
 
   .sk-hint-wrap {
